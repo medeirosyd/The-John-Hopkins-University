@@ -1,4 +1,4 @@
-Fishing for Phishes: Applying Capture-Recapture Methods to Estimate Phishing Populations
+### Fishing for Phishes: Applying Capture-Recapture Methods to Estimate Phishing Populations
 
 ### Executive Summary (Résumé)
 
@@ -73,7 +73,7 @@ Using 80 days of phishing report data (January 1 – March 21, 2007) from two in
 
 
 
-UPDATE TO DEC-2026 REALITY
+### UPDATE TO DEC-2026 REALITY
 
 
 Since the 2007 Weaver & Collins study, almost every foundational assumption about phishing infrastructure, evasion, and measurement has been upended. While the core statistical challenge—estimating hidden threats from incomplete, biased telemetry—remains relevant, modern threat research shows that both the adversaries and the defenses have fundamentally evolved:
@@ -95,8 +95,6 @@ Since the 2007 Weaver & Collins study, almost every foundational assumption abou
 * **Generative AI Polymorphism:** LLMs generate thousands of unique, context-aware email variants and dynamically tailored lures so that no two victims receive the exact same message or URL structure.
 * **Multi-Hop & CAPTCHA Gating:** Campaigns routinely use multi-step redirect chains, QR codes (**quishing**), and **CAPTCHA gates** (like Cloudflare Turnstile lookalikes) to block automated security crawlers and sandbox scanners from ever reaching the phishing payload.
 * **Ephemeral Lifespans:** While the 2007 paper noted scams lasting several days on average, modern phishing URLs often stay active for **mere hours or minutes**—frequently launching during peak business hours ("End-of-Day Blur") to maximize clicks before blocklists update.
-
-
 
 ### 4. Attack Surfaces: Beyond Email and Banking
 
